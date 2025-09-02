@@ -1,6 +1,8 @@
 ## Hotel Sentiment Analysis
 
-This project analyzes the sentiment of user reviews using machine learning and natural language processing techniques.
+
+## Overview
+This project consists of a flask app, where user review is computed based on the previous trained data using TfidfVectorizer and LogisticRegressor. On analyzing the user given review , it provide the reaction either it is positive or negative. 
 
 ## Features
 - Preprocesses and cleans review text
@@ -13,6 +15,7 @@ This project analyzes the sentiment of user reviews using machine learning and n
 - pandas
 - scikit-learn
 - nltk
+- flask
 
 ## Usage
 
